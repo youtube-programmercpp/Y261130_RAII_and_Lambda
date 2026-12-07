@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/ソリューション項目/" />
+  <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="8e69034d-85c9-41e2-86f5-ad3f119f1777" />
+  <Project Path="Error/Error.vcxproj" Id="e0d0ed8a-c9b1-4ea7-8b08-b2b86cd743a6" />
+</Solution>
